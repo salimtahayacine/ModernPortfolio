@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salim Taha Yacine — Fullstack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Orbs -->
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<!-- ══ NAVBAR ══ -->
+<nav>
+  <a href="#hero" class="logo" style="display: flex; align-items: center; gap: 0.5rem;">
+    <img src="assets/me.png" alt="Salim" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 2px solid var(--neon);">
+    STY<span>.</span>
+  </a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display: flex; gap: 1rem; align-items: center;">
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+      <span class="icon-sun">☀️</span>
+      <span class="icon-moon" style="display: none;">🌙</span>
+    </button>
+    <a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.75rem;">Hire Me →</a>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        Available for work
+      </div>
+      <h1>
+        <span class="line">Salim</span>
+        <span class="line neon">Taha</span>
+        <span class="line neon2">Yacine</span>
+      </h1>
+      <p class="hero-desc">
+        Experienced full-stack web/mobile developer with a passion for creating dynamic and user-centered applications.
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">View Work ↓</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit orbit1"><div class="orbit-dot od1"></div></div>
+      <div class="orbit orbit2"><div class="orbit-dot od2"></div></div>
+      <div class="orbit orbit3"><div class="orbit-dot od3"></div></div>
+      <div class="avatar-ring">
+        <div class="avatar-inner"><img src="assets/me.png" alt="Salim Taha Yacine" style="width: 100%; height: 100%; object-fit: cover;"></div>
+      </div>
+      <div class="float-badge fb1"><span class="icon">⚡</span>Spring Boot · Java</div>
+      <div class="float-badge fb2"><span class="icon">🛠</span>React Native · JS</div>
+      <div class="float-badge fb3"><span class="icon">🗄</span>SQL · WordPress</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-text-col reveal">
+    <div class="section-label">Who I Am</div>
+    <h2>Building with <span style="color:var(--neon)">precision</span> &amp; passion</h2>
+    <div class="about-text">
+      <p>I’m a software engineer specializing in building (and occasionally designing) exceptional digital experiences. Currently, I’m focused on being a Pro Fullstack Web and Mobile engineer.</p>
+      <p>UI/UX Designer &amp; Web/Mobile full-stack Developer. Based in Temara, MAROC. I have been building professional web and mobile applications since 2017.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num" data-count="8">0</div><div class="stat-label">Years Exp.</div></div>
+      <div class="stat"><div class="stat-num" data-count="30">0</div><div class="stat-label">Projects Done</div></div>
+      <div class="stat"><div class="stat-num" data-count="15">0</div><div class="stat-label">Happy Clients</div></div>
+      <div class="stat"><div class="stat-num" data-count="10">0</div><div class="stat-label">Tech Stack</div></div>
+    </div>
+  </div>
+
+  <div class="tech-wheel reveal" style="transition-delay:0.2s">
+    <div class="tech-center">Tech<br>Stack</div>
+    <!-- positioned pills via JS -->
+  </div>
+</section>
+
+<!-- ══ SKILLS ══ -->
+<section id="skills">
+  <div class="skills-header reveal">
+    <div class="section-label" style="justify-content:center">What I Do</div>
+    <h2>Core <span style="color:var(--neon)">Capabilities</span></h2>
+  </div>
+  <div class="skills-grid">
+
+    <div class="skill-card reveal">
+      <span class="skill-icon">🎨</span>
+      <div class="skill-name">Front-End Development</div>
+      <div class="skill-desc">Designing and creating user interfaces (UI) for web and mobile applications using HTML, CSS, JavaScript, and interactive elements.</div>
+      <div class="skill-bar"><div class="skill-fill" style="--w:0.90"></div></div>
+    </div>
+
+    <div class="skill-card reveal" style="transition-delay:0.1s">
+      <span class="skill-icon">⚙️</span>
+      <div class="skill-name">Back-End Development</div>
+      <div class="skill-desc">Developing server-side logic and building APIs (Java, Spring Boot) to support web and mobile app functionality.</div>
+      <div class="skill-bar"><div class="skill-fill" style="--w:0.85; animation-delay:0.3s"></div></div>
+    </div>
+
+    <div class="skill-card reveal" style="transition-delay:0.2s">
+      <span class="skill-icon">🗄️</span>
+      <div class="skill-name">Database Management</div>
+      <div class="skill-desc">Designing and implementing databases (PostgreSQL, SQL Server) to efficiently store, retrieve, and manage data securely.</div>
+      <div class="skill-bar"><div class="skill-fill" style="--w:0.80; animation-delay:0.6s"></div></div>
+    </div>
+
+    <div class="skill-card reveal" style="transition-delay:0.1s">
+      <span class="skill-icon">☁️</span>
+      <div class="skill-name">Server & Deployment</div>
+      <div class="skill-desc">Setting up, configuring, and deploying to production servers (AWS, Tomcat), ensuring high scalability and reliability.</div>
+      <div class="skill-bar"><div class="skill-fill" style="--w:0.75; animation-delay:0.4s"></div></div>
+    </div>
+
+    <div class="skill-card reveal" style="transition-delay:0.2s">
+      <span class="skill-icon">🧪</span>
+      <div class="skill-name">Testing and Debugging</div>
+      <div class="skill-desc">Writing tests and conducting debugging and code optimization to enhance app performance and overall user experience.</div>
+      <div class="skill-bar"><div class="skill-fill" style="--w:0.80; animation-delay:0.5s"></div></div>
+    </div>
+
+    <div class="skill-card reveal" style="transition-delay:0.3s">
+      <span class="skill-icon">🔐</span>
+      <div class="skill-name">Security Implementation</div>
+      <div class="skill-desc">Integrating advanced authentication mechanisms (Spring Security, JWT) and implementing protection against common web vulnerabilities.</div>
+      <div class="skill-bar"><div class="skill-fill" style="--w:0.85; animation-delay:0.7s"></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ PROJECTS ══ -->
+<section id="projects">
+  <div class="projects-header reveal">
+    <div class="section-label" style="justify-content:center">Portfolio</div>
+    <h2>Selected <span style="color:var(--neon2)">Projects</span></h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- FEATURED -->
+    <div class="project-card featured reveal">
+      <div class="project-img">
+        <div class="proj-bg" style="background: linear-gradient(135deg, #0d1f3c, #0a2a20);"></div>
+        <div class="proj-icon" style="color:var(--neon)">🏛️</div>
+        <img src="assets/shopflow.png" class="hover-img" alt="SGIA" style="object-fit: cover;">
+      </div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag">Java</span>
+          <span class="tag purple">Spring Boot</span>
+          <span class="tag pink">GovTech</span>
+        </div>
+        <div class="project-title">SGIA — Ministère de l'Équipement</div>
+        <div class="project-desc">Système de Gestion des Investissements et des Achats - Plateforme gouvernementale pour la gestion des dépenses et des marchés au Ministère de l'Équipement et de l'Eau.</div>
+        <div class="project-links">
+          <a href="#" class="plink">Attime Technologie →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" style="transition-delay:0.1s">
+      <div class="project-img">
+        <div class="proj-bg" style="background: linear-gradient(135deg, #1a0d3c, #0d0a2a);"></div>
+        <div class="proj-icon" style="color:var(--neon2)">📄</div>
+        <img src="assets/nexchat.png" class="hover-img" alt="Système de qualification" style="object-fit: cover;">
+      </div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag purple">Angular</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">SQL Server</span>
+        </div>
+        <div class="project-title">Qualification des Entreprises</div>
+        <div class="project-desc">Application web de suivi des certifications "Habitat" avec génération automatique de PV et certificats, incluant API de signature électronique.</div>
+        <div class="project-links">
+          <a href="#" class="plink">I2S Ingénierie →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" style="transition-delay:0.2s">
+      <div class="project-img">
+        <div class="proj-bg" style="background: linear-gradient(135deg, #2a0d1a, #1a0a10);"></div>
+        <div class="proj-icon" style="color:var(--neon3)">🗺️</div>
+        <img src="assets/datapulse.png" class="hover-img" alt="Application cartographique" style="object-fit: cover;">
+      </div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag pink">OpenLayers</span>
+          <span class="tag">ECharts</span>
+          <span class="tag purple">Java</span>
+        </div>
+        <div class="project-title">Map Application & DataViz</div>
+        <div class="project-desc">Application web de géolocalisation avec filtres avancés et calculs, utilisant OpenLayers et Apache ECharts pour la visualisation de données géographiques.</div>
+        <div class="project-links">
+          <a href="#" class="plink">I2S Ingénierie →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" style="transition-delay:0.3s">
+      <div class="project-img">
+        <div class="proj-bg" style="background: linear-gradient(135deg, #0d2a1a, #1a1a2a);"></div>
+        <div class="proj-icon" style="color:var(--neon)">📋</div>
+        <img src="assets/shopflow.png" class="hover-img" alt="Clone Trello" style="object-fit: cover;">
+      </div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag">Vue.js 3</span>
+          <span class="tag purple">Vert.x</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+        <div class="project-title">Clone Trello — Workspace Manager</div>
+        <div class="project-desc">Application de gestion de projets avec espaces de travail, listes et cartes de tâches (à faire, en cours, terminé).</div>
+        <div class="project-links">
+          <a href="#" class="plink">DEVOX →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="contact-inner reveal">
+    <div class="section-label" style="justify-content:center">Let's Connect</div>
+    <div class="big-text">Got a project? <span class="highlight">Let's build it.</span></div>
+    <p class="contact-sub">I'm always open to exciting opportunities, freelance projects, or just a good conversation about tech. Drop me a message.</p>
+    <a href="mailto:Salimtahayacine@gmail.com" class="contact-email">
+      <span>✉</span>
+      Salimtahayacine@gmail.com
+    </a>
+    <div class="social-row">
+      <a href="https://www.facebook.com/tahayacine.salim" target="_blank" class="social-btn" title="Facebook">
+        <svg fill="currentColor" width="18" height="18" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/taha-yacine-salim-4606a8225" target="_blank" class="social-btn" title="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1ZM8.339 18.337H5.667v-8.59h2.672v8.59ZM7.003 8.574a1.548 1.548 0 1 1 0-3.096 1.548 1.548 0 0 1 0 3.096Zm11.335 9.763h-2.669V14.16c0-.996-.018-2.277-1.388-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248h-2.667v-8.59h2.56v1.174h.037c.355-.675 1.227-1.387 2.524-1.387 2.704 0 3.203 1.778 3.203 4.092v4.71Z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/stronglover" target="_blank" class="social-btn" title="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div>© 2025 Salim Taha Yacine — All rights reserved.</div>
+  <div>Built with ❤️ &amp; ☕</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
